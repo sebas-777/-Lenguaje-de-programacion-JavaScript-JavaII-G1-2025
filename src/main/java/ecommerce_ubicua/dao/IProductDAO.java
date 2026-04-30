@@ -1,16 +1,15 @@
 package ecommerce_ubicua.dao;
 
-import ecommerce_ubicua.dominio.Products;
+import ecommerce_ubicua.dominio.Product;
 
 import java.util.List;
 
 public interface IProductDAO {
 
-    List<Products> listProduct();
-
-    boolean searchProductById(Products products);
-    boolean addProducts(Products products);
-    boolean updateProducts(Products products);
-    boolean deleteProducts(Products products);
+    List<Product> listProduct();
+    boolean searchProductById(Product products);
+    boolean addProducts(Product products);
+    boolean updateProducts(Product products);
+    boolean deleteProducts(Product products);
 
 }

@@ -6,10 +6,10 @@ import java.sql.DriverManager;
 public class Conexion {
     public static Connection getConexion(){
         Connection conexion = null;
-        var baseDatos = "ecommerce_db";
+        var baseDatos = "tienda_online";
         var url = "jdbc:mysql://localhost:3306/" + baseDatos;
         var usuario = "root";
-        var password = "Soloporhoy2040*";
+        var password = "Isa2024";
         try{
             Class.forName("com.mysql.cj.jdbc.Driver");
             conexion = DriverManager.getConnection(url,usuario,password);
